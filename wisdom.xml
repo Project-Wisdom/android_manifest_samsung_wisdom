@@ -8,19 +8,19 @@
     path="device/samsung/wisdom"
     name="Project-Wisdom/android_device_samsung_wisdom"
     remote="github-full"
-    revision="17" />
+    revision="17-4.4.302" />
 
   <project
     path="vendor/samsung/wisdom"
     name="Project-Wisdom/proprietary_vendor_samsung_wisdom"
     remote="github-full"
-    revision="17" />
+    revision="17-4.4.302" />
 
   <project
     path="kernel/samsung/wisdom"
     name="Project-Wisdom/android_kernel_samsung_wisdom"
     remote="github-full"
-    revision="17" />
+    revision="17-4.4.302" />
 
   <project
     path="packages/apps/PhhIms"
