@@ -4,6 +4,8 @@
     name="github-full"
     fetch="https://github.com/" />
 
+  <!-- Install this manifest for Wisdom and PhhIms. Roomservice only
+       covers the LineageOS support projects. -->
   <project
     path="device/samsung/wisdom"
     name="Project-Wisdom/android_device_samsung_wisdom"
@@ -106,6 +108,4 @@
     name="LineageOS/android_hardware_samsung_slsi_scsc_wifibt_wpa_supplicant_lib"
     remote="github-full"
     revision="lineage-24.0" />
-
-
 </manifest>
